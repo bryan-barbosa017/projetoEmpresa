@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+#cabecalho{
+    height: 150px;
+    background-image: url(img/cabeçalho.jpg);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#cabecalho button{
+    padding-bottom: 40px;
+    padding-top: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+#conteudo{
+    height: 500px;
+    width: 1300px;
+    background-color: rgb(20, 27, 38);
+    float: left;
+}
+
+#conteudo h1{
+    color:white;
+    margin-left: 15px;
+}
+
+#conteudo h3{
+    color:white;
+    margin-left: 15px;
+}
+
+#lado{
+    height: 500px;
+    width: 209px;
+    background-image: url(img/ladod.png);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: cover;
+    float: left;
+}
+
+#rodape{
+    height: 80px;
+    /*width: 300px;*/
+    background-image: url(img/cabeçalho.jpg);
+    background-position: bottom;
+    clear: both;
+    width: 100%;
+    text-align: center;
+}
+
+#rodape h3{
+    color: white;
+}
+
+.catalogo {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    color: white;
+}
+
+form {
+    /* Apenas para centralizar o form na página */
+    margin: 0 auto;
+    width: 400px;
+    /* Para ver as bordas do formulário */
+    padding: 1em;
+    border: 5px solid #ccc;
+    border-radius: 1em;
+    background-color: white;
+  }
+
+  form fieldset + fieldset {
+    margin-top: 5px;
+  }
+
+  label {
+    /*Para ter certeza que todas as labels tem o mesmo tamanho e estão propriamente alinhadas */
+    display: inline-block;
+    width: 100px;
+    text-align: left;
+  }
+
+  input,
+textarea {
+  /* Para certificar-se que todos os campos de texto têm as mesmas configurações de fonte. Por padrão, textareas ter uma fonte monospace*/
+  font: 1em sans-serif;
+
+  /* Para dar o mesmo tamanho a todos os campo de texto */
+  width: 300px;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+
+  /* Para harmonizar o look & feel das bordas nos campos de texto*/
+  border: 1px solid #999;
+}
+
+input:focus,
+textarea:focus {
+  /* Dar um pouco de destaque nos elementos ativos */
+  border-color: #000;
+}
+
+textarea {
+    /* Para alinhar corretamente os campos de texto de várias linhas com sua label*/
+    vertical-align: top;
+  
+    /* Para dar espaço suficiente para digitar algum texto */
+    height: 5em;
+  
+    /* Para permitir aos usuários redimensionarem qualquer textarea verticalmente. Ele não funciona em todos os browsers */
+    resize: vertical;
+  }
+
+  .button {
+    /* Para posicionar os botões para a mesma posição dos campos de texto */
+    padding-left: 90px; /* mesmo tamanho que os elementos do tipo label */
+    padding-top: 15px;
+    
+  }
+  button {
+    /* Esta margem extra representa aproximadamente o mesmo espaço que o espaço entre as labels e os seus campos de texto*/
+    margin-left: 0.5em;
+    color: rgb(255, 255, 255);
+    background-color: #000;
+    border-radius: 5px;
+    font-size: 15px;
+  }
+
+ #resultados{
+        /* Apenas para centralizar o form na página */
+        margin: 0 auto;
+        width: 400px;
+        /* Para ver as bordas do formulário */
+        padding: 1em;
+        border: 5px solid #ccc;
+        border-radius: 1em;
+        margin-top: 20px;
+        background-color: white;
+  }
+
+#table h1{
+    color: white;
+}
+
+#table h3{
+    color: white;
+}
+
+#contato.html lado{
+    background-color: rgb(20, 27, 38);
+}
